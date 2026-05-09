@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205169954268",
+    "project_id": "accidentdata-8b0ea",
+    "storage_bucket": "accidentdata-8b0ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205169954268:android:5ea48a327d8a20d3f65319",
+        "android_client_info": {
+          "package_name": "com.example.accidentdetector"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhpQXGKyvuu5BWRi_YPpBY_b1ctjRKF80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
